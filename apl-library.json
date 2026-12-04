@@ -1,0 +1,20 @@
+{
+  "name": "openvino_telemetry",
+  "package": "openvino-telemetry",
+  "version": "1.0.0",
+  "title": "مكتبة openvino_telemetry — مكتبة openvino_telemetry للغة APL للغة APL",
+  "description": "مكتبة openvino_telemetry للغة APL. كلمات عربية للغة APL تلف حزمة openvino_telemetry.",
+  "entry": "openvino_telemetry_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openvino-telemetry"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openvino_telemetry"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openvino_telemetry"
+}
