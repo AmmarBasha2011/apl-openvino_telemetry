@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة openvino_telemetry للغة APL
 
 مكتبة openvino_telemetry للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `openvino_telemetry`.
